@@ -414,3 +414,14 @@ function calcular(expirado=false){
 
 </body>
 </html>
+<div class="card">
+<h2>📱 Comparte este juego</h2>
+
+<img
+id="qr"
+style="max-width:250px;width:100%;display:block;margin:auto;">
+
+</div>
+document.getElementById('qr').src =
+'https://quickchart.io/qr?size=250&text=' +
+encodeURIComponent(window.location.href);
