@@ -411,17 +411,23 @@ function calcular(expirado=false){
 }
 
 </script>
+<div class="card">
+    <h2>📱 Comparte este juego</h2>
 
+    <img
+        id="qr"
+        alt="Código QR"
+        style="max-width:250px;width:100%;display:block;margin:auto;">
+
+    <p style="text-align:center;">
+        Escanea el código QR para acceder al juego.
+    </p>
+</div>
+
+<script>
+document.getElementById('qr').src =
+    'https://quickchart.io/qr?size=250&text=' +
+    encodeURIComponent(window.location.href);
+</script>
 </body>
 </html>
-<div class="card">
-<h2>📱 Comparte este juego</h2>
-
-<img
-id="qr"
-style="max-width:250px;width:100%;display:block;margin:auto;">
-
-</div>
-document.getElementById('qr').src =
-'https://quickchart.io/qr?size=250&text=' +
-encodeURIComponent(window.location.href);
